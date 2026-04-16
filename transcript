@@ -1,0 +1,51 @@
+# Error opening C:/Users/ACER/Desktop/test/seq_110.v
+# Path name 'C:/Users/ACER/Desktop/test/seq_110.v' doesn't exist.
+# Error opening C:/Users/ACER/Desktop/test/seq_110.v
+# Path name 'C:/Users/ACER/Desktop/test/seq_110.v' doesn't exist.
+# Error opening C:/Users/ACER/Desktop/test/seq_110.v
+# Path name 'C:/Users/ACER/Desktop/test/seq_110.v' doesn't exist.
+# Error opening C:/Users/ACER/Desktop/test/testbench.v
+# Path name 'C:/Users/ACER/Desktop/test/testbench.v' doesn't exist.
+# Error opening C:/Users/ACER/Desktop/test/testbench.v
+# Path name 'C:/Users/ACER/Desktop/test/testbench.v' doesn't exist.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 11:17:38 on Apr 14,2026
+# Loading work.testbench
+# Loading work.seq_110
+add wave -position end  sim:/testbench/clk
+add wave -position end  sim:/testbench/rst_n
+add wave -position end  sim:/testbench/state
+add wave -position end  sim:/testbench/out
+add wave -position end  sim:/testbench/in
+run
+# Error opening C:/Users/ACER/Desktop/test/testbench.v
+# Path name 'C:/Users/ACER/Desktop/test/testbench.v' doesn't exist.
+# Error opening C:/Users/ACER/Desktop/test/testbench.v
+# Path name 'C:/Users/ACER/Desktop/test/testbench.v' doesn't exist.
+vsim work.testbench
+# End time: 11:21:13 on Apr 14,2026, Elapsed time: 0:03:35
+# Errors: 0, Warnings: 5
+# vsim work.testbench 
+# Start time: 11:21:13 on Apr 14,2026
+# Loading work.testbench
+# Loading work.seq_110
+run
+# Error opening C:/Users/ACER/Desktop/test/testbench.v
+# Path name 'C:/Users/ACER/Desktop/test/testbench.v' doesn't exist.
+quit -sim
+# End time: 11:21:38 on Apr 14,2026, Elapsed time: 0:00:25
+# Errors: 0, Warnings: 2
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 11:21:56 on Apr 14,2026
+# Loading work.testbench
+# Loading work.seq_110
+add wave -position end  sim:/testbench/in
+add wave -position end  sim:/testbench/clk
+add wave -position end  sim:/testbench/rst_n
+add wave -position end  sim:/testbench/state
+add wave -position end  sim:/testbench/out
+run
+# End time: 11:28:58 on Apr 14,2026, Elapsed time: 0:07:02
+# Errors: 0, Warnings: 1

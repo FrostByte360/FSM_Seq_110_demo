@@ -1,0 +1,80 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_110
+vseq_101
+!s110 1776134789
+!i10b 1
+!s100 45S<X^oF7=>4^dn8^_ZCz2
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IcDmzmH:0QEdkNS@R@A<_40
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/Users/ACER/Desktop/test
+w1776134780
+Z3 8C:/Users/ACER/Desktop/test/seq_110.v
+Z4 FC:/Users/ACER/Desktop/test/seq_110.v
+!i122 9
+Z5 L0 15 60
+Z6 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1776134789.000000
+!s107 C:/Users/ACER/Desktop/test/seq_110.v|
+Z7 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/ACER/Desktop/test/seq_110.v|
+!i113 1
+Z8 o-work work
+Z9 tCvgOpt 0
+vseq_110
+Z10 !s110 1776134834
+!i10b 1
+!s100 KejiOcP@Y1Zd<1^>97<Jm3
+R0
+Ic12j@ZFI:FB9JR77YfTDR3
+R1
+R2
+w1776134831
+R3
+R4
+!i122 11
+R5
+R6
+r1
+!s85 0
+31
+Z11 !s108 1776134834.000000
+Z12 !s107 C:/Users/ACER/Desktop/test/seq_110.v|
+R7
+!i113 1
+R8
+R9
+vtestbench
+R10
+!i10b 1
+!s100 <HY3W6Xa8b?=]GW4Na:`@1
+R0
+Ijn0TbN30RLdQkHiW3N55:0
+R1
+R2
+w1776134785
+8C:/Users/ACER/Desktop/test/testbench.v
+FC:/Users/ACER/Desktop/test/testbench.v
+!i122 10
+L0 2 37
+R6
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/ACER/Desktop/test/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/ACER/Desktop/test/testbench.v|
+!i113 1
+R8
+R9
